@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17 лет • Итоги 2026</title>
+<script async src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:grid;place-items:center;background:radial-gradient(ellipse at center,#20192d,#08080b 75%);color:white;font:18px Arial,sans-serif}
+main{width:min(1160px,86vw);position:relative;margin:4vh auto;--a:#c6ff43;--b:#8544ff}
+article{position:relative;isolation:isolate;overflow:hidden;border-radius:32px;background:#111014;box-shadow:0 30px 90px #0009,inset 0 0 0 1px #ffffff1a;display:flex;flex-direction:column;min-height:min(700px,84vh);padding:clamp(24px,3vw,44px)}
+article:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 93% 35%,var(--b),transparent 65%),linear-gradient(125deg,#101015 25%,var(--b) 170%);z-index:-1;animation:fade .65s}
+nav{display:flex;gap:6px}
+nav i{height:4px;flex:1;background:#ffffff35;border-radius:5px;transition:background .3s}
+nav .done{background:white}nav .now{background:var(--a)}
+header,footer{display:flex;align-items:center;justify-content:space-between}
+header{margin-top:24px}
+strong{font:bold 13px monospace;letter-spacing:1px;color:#ffffffbb}
+label{font:bold 14px Arial;display:flex;gap:10px;align-items:center;border:1px solid #ffffff36;padding:10px 16px;border-radius:30px;background:#ffffff09}
+label:before{content:"";width:20px;height:20px;background:var(--a);clip-path:polygon(0 35%,15% 35%,15% 65%,0 65%,0 35%,22% 35%,22% 14%,37% 14%,37% 86%,22% 86%,22% 35%,44% 35%,44% 0,59% 0,59% 100%,44% 100%,44% 35%,66% 35%,66% 23%,81% 23%,81% 77%,66% 77%,66% 35%,88% 35%,88% 42%,100% 42%,100% 58%,88% 58%,88% 35%)}
+section{flex:1;display:grid;grid-template-columns:52% 48%;align-items:center;padding:32px 0;animation:enter .5s both}
+.copy{position:relative;z-index:1;padding-left:1vw}
+h1{font:1000 clamp(44px,5.6vw,82px)/.98 Arial;letter-spacing:-.065em;margin:0;text-wrap:balance;overflow-wrap:anywhere}
+em{display:block;color:var(--a);font-style:normal}
+p{font-size:clamp(19px,1.8vw,27px);line-height:1.32;margin:24px 0 8px;white-space:pre-line}
+small{font-size:14px;color:#ffffffa8}
+button{color:white;cursor:pointer;border:none;transition:transform .2s,background .2s}
+button:hover{transform:scale(1.06)}
+button:disabled{opacity:.25;cursor:default}
+.arrow{position:absolute;top:calc(50% - 25px);width:50px;height:50px;border-radius:50%;background:#ffffff0b;border:1px solid #ffffff30;font-size:26px}
+#prev{right:calc(100% + 15px)}#next{left:calc(100% + 15px)}
+.action{display:block;margin-top:32px;border-radius:40px;padding:17px 30px;background:var(--a);color:#101010;font:bold 19px Arial}
+.art{width:112%;margin-left:-5%;overflow:visible}
+.spin{transform-origin:250px 250px;animation:rotate 36s linear infinite}
+footer{color:#ffffff9c;font:12px monospace;letter-spacing:1px}
+footer b{background:repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 5px,currentColor 5px 6px,transparent 6px 8px,currentColor 8px 12px,transparent 12px 15px);height:22px;width:94px}
+.media{grid-template-columns:36% 64%;gap:0}
+.media h1{font-size:clamp(36px,4vw,60px)}
+.media .copy{padding-right:20px}
+.files{display:flex;gap:12px}
+.files>*{width:0;flex:1;min-width:0;height:min(54vh,490px);background:#0007;object-fit:contain;border-radius:18px;display:grid;place-items:center}
+@keyframes rotate{to{transform:rotate(360deg)}}
+@keyframes enter{from{opacity:0;transform:translateX(var(--dx,25px))}}
+@keyframes fade{from{opacity:.2}}
+@media(max-width:980px){
+main{width:94vw}.arrow{top:auto;bottom:14px;z-index:2}#prev{left:20px}#next{right:20px;left:auto}footer{justify-content:center;height:32px}footer b{display:none}article{padding-bottom:22px}}
+@media(max-width:720px){
+section,.media{grid-template-columns:100%;gap:20px}.art{width:72%;margin:auto}.files>*{height:36vh}article{border-radius:22px;padding:20px}h1{font-size:clamp(35px,10vw,56px)}label{font-size:12px}footer{font-size:10px;letter-spacing:0}.action{margin-top:18px}p{margin-top:16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.paint{width:min(90vw,168vh,1920px);margin:0;container-type:inline-size}
+.paint article{aspect-ratio:16/9;min-height:0;padding:.38cqw;background:#c0c0c0;color:#111;border-radius:0;border:4px outset #ddd;box-shadow:0 2cqw 6cqw #0009}
+.paint article:before,.paint label:before{display:none}
+.paint header{order:-1;background:linear-gradient(90deg,navy,#1485d0);color:white;margin:0;padding:.35cqw .65cqw}
+.paint label,.paint strong{background:none;border:none;padding:0;color:white;font:bold 1.33cqw Tahoma,Arial}
+.paint label:before{display:block;content:"🎨";clip-path:none;background:none;width:auto;height:auto}
+.paint label:after{content:" .bmp — Paint";margin-left:-.6cqw}
+.paint nav{margin:.4cqw 0;gap:.32cqw}
+.paint nav i{border-radius:0;height:.68cqw;background:#eee;border:1px inset #fff}
+.paint nav .done{background:#000080}.paint nav .now{background:red}
+.paint section{position:relative;background:white;border:3px inset silver;padding:0 3cqw 0 4cqw;grid-template-columns:45% 55%;min-height:0;gap:0;overflow:hidden}
+.paint .copy{padding:0 2cqw 0 0}
+.paint .copy:before{content:attr(data-tag);display:inline-block;font:bold 1.95cqw "Comic Sans MS",Arial;background:#ffff00;padding:.12em .45em;transform:rotate(-3deg);margin-bottom:2cqw}
+.paint h1{font:bold 4.65cqw/1.06 "Comic Sans MS",Arial;letter-spacing:-.05em;color:#0000c8;text-wrap:initial}
+.paint p{font:2cqw/1.23 "Comic Sans MS",Arial;margin:2cqw 0 0}
+.paint .files{gap:.7cqw;outline:2px dashed #555;outline-offset:.45cqw}
+.paint .files>*{height:38cqw;background:white;border-radius:0}
+.paint footer{height:3.65cqw;justify-content:space-between;padding:.3cqw;color:black;font:1.15cqw Tahoma;letter-spacing:0}
+.paint footer b{display:grid;grid-template-columns:repeat(14,1.3cqw);background:none;width:auto;height:auto}
+.paint footer i{height:1.3cqw;border:2px inset silver}
+.paint .arrow{background:silver;border:3px outset white;color:black;border-radius:0;top:47%;width:4cqw;height:4cqw;font:bold 2.4cqw Arial;padding:0}
+.paint #prev{left:auto;right:101%}.paint #next{right:auto;left:101%}
+.paint .wide{display:flex;flex-direction:column;justify-content:center;text-align:center;gap:3cqw}
+.paint .wide .files{width:93%}.paint .wide img{height:8.3cqw}
+.paint .wide p{margin-top:1cqw}
+.paint .meme .copy{padding-top:5cqw}
+.paint .meme .copy:before{position:absolute;top:-3cqw}
+.paint .meme h1{position:relative;font-size:4.15cqw;white-space:nowrap}
+.meme svg{position:absolute;width:40cqw;left:0;bottom:100%;height:8cqw;pointer-events:none}
+.paint .meme .copy:before{top:-9cqw}
+.paint .meme p{max-width:38cqw}
+.paint .meme .files{transform:rotate(2deg)}
+.paint .meme img{height:36cqw}
+body{background:#008080}
+.paint .solo{display:flex;justify-content:center;text-align:center;padding:0 6cqw}
+.paint .solo .copy{padding:0}
+.paint .solo p{font-size:2.55cqw}
+.paint .intro{grid-template-columns:55% 45%}
+.paint .intro h1{font-size:6.25cqw;line-height:1}
+.paint em{color:red;transform:rotate(-3deg);text-decoration:underline wavy blue .2cqw}
+.paint small{color:#333;font:1.28cqw Tahoma}
+.paint .action{margin-top:1.6cqw;border: .35cqw outset white;background:silver;border-radius:0;font:bold 2cqw Tahoma;padding:.65cqw 2cqw}
+.paint .action:active,.paint .arrow:active{border-style:inset}
+.paint .cake{width:100%;transform:rotate(5deg)}
+.paint .cyber img{height:12.8cqw}
+.paint .wish h1{font-size:4cqw}
+.paint .wish p{font-size:2.24cqw;line-height:1.4}
+.paint .wish p b{color:red;font-size:3cqw}
+.paint .offer .copy:before{display:none}
+.paint .offer h1{font:bold 6cqw Impact,Arial;letter-spacing:-.03em;transform:rotate(-3deg);text-shadow:.3cqw .3cqw #00ffff}
+.ad{display:inline-block;background:#ff0;color:red;border:.65cqw outset red;box-shadow:.8cqw .8cqw black;font:1000 7cqw Arial;padding:1cqw 3cqw;margin:4cqw 0 2cqw;animation:pulse .65s infinite alternate}
+.ad:hover{background:#0f0}
+.paint .offer .action{margin:1cqw auto;font-size:1.25cqw}
+@keyframes pulse{to{transform:scale(1.08) rotate(2deg)}}
+@media(prefers-reduced-motion:reduce){.ad{animation:none}}
+
+.paint .files .cover{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1cqw;background:repeating-linear-gradient(135deg,#ddd 0 1cqw,#ccc 1cqw 2cqw);color:navy;font:bold 1.8cqw Tahoma;border:.35cqw outset #eee}
+.paint .cover:hover{transform:none;color:red;background:#ffff7b}
+.paint .cover:active{border-style:inset}
+.cover span{background:silver;border:.25cqw outset white;color:black;padding:.4cqw 1cqw;font:bold 1.3cqw Tahoma}
+.paint .wide .files>*{height:8.3cqw}
+.paint .cyber .files>*{height:12.8cqw}
+.paint .meme .files>*{height:36cqw}
+#sound{background:silver;color:navy;border:.18cqw outset white;font:bold 1.2cqw Tahoma;padding:.35cqw 1cqw}#sound:active{border-style:inset}</style>
+
+<main>
+<article>
+<nav aria-label="Прогресс"></nav>
+<header><label></label><strong></strong></header>
+<section aria-live="polite"></section>
+<footer><span>2026 &nbsp; / &nbsp; ИТОГИ ГОДА</span><button id="sound" type="button">♫ Включить музыку</button><b></b></footer><audio id="song" loop preload="auto" src="music.mp3"></audio>
+</article>
+<button class="arrow" id="prev" aria-label="Назад">←</button>
+<button class="arrow" id="next" aria-label="Вперёд">→</button>
+</main>
+<script>
+// Плашка, заголовок, комментарий, файлы, надпись на пластинке, два цвета
+const slides=[
+["WRAPPED 2026","здарова лопух с 17 летием","твои итоги за 26 год",[],"17","#c6ff43","#7934ef"],
+["Главный завоз","Стрижка под 0","я до сих пор не понимаю нахуя ты это сделал",["zavoz.mp4","zavoz.jpg"],"0","#78ffe8","#075f83"],
+["Главный мем","Я жму 90кг в жиме","я тоже по факту жму сотку, в жиме ногах (напоминаю он стебется надо мной когда весит на 20кг больше)",["meme.png"],"90","#ffdf53","#c43b21"],
+["Главный фейл","Эра киберспортсмена","ну пацан к успеху шел, дошел до 4к ммр",["fail.png"],"4К","#a6ff64","#137757"],
+["Главный кринж","Покраска волос в синий","как и отруб их как и покраска я не ебу нахуй она была потому что ты их состриг через полтора месяца и стал еще уебищнее",["cringe.mp4"],"1½","#78faff","#2349ed"],
+["Главный рейдж","Разьеб двери","бля ну это фиаско, жаль меня не было тогда",["rage.png"],"!!!","#ffac55","#be163e"],
+["Главное достижение года","Мамкин сынок","ну ебать я так же делаю впринцеп, но я хотя бы учусь и делаю хоть что то в отличии от тебя инцела который даже этот сайт бы не сделал",["award.png"],"♥","#ffb5e5","#9f3387"],
+["Лучшая бывшая за год","бля ну.... это лучше чем некая миссис к","",[]],
+["Главный прорыв в гейм прохождении","Cyberpunk 2077","гта 6 всеровно лучше будет",["cyberpunk.png"]],
+["БАБАХ! 🎉","С днем рождения мой хороший друг","(твоя мама седня мне заплатила бабки за дружбу)\n\nжелаю тебе быть умнее(взять i7 14700kf а не обосанный райзен) не играть в гунбайт игры по 20 часов как ишак тупой и апнуть титяна, а как приедешь накуримся и набухаемся и нагуляемся во всю! ",[]],
+["Подарок","ТУТ ТВОЙ ПОДАРОК","",[]]
+];
+const $=s=>document.querySelector(s),root=$("main"),panel=$("section"),prev=$("#prev"),next=$("#next");
+let index=0, timer;
+const song=$("#song"),sound=$("#sound");
+let started=false;
+function mix(){
+ const talking=[...panel.querySelectorAll("video")].some(v=>!v.paused&&!v.ended&&!v.muted&&v.volume>0);
+ song.volume=talking ? 0.045 : 0.32;
+}
+function startMusic(){
+ started=true;
+ mix();
+ song.play().catch(()=>{sound.textContent="♫ Включить музыку"});
+}
+song.onplay=()=>sound.textContent="♫ Выключить музыку";
+song.onpause=()=>sound.textContent="♫ Включить музыку";
+sound.onclick=()=>{if(song.paused)startMusic();else song.pause();sound.blur()};
+
+const giftURL=URL.createObjectURL(new Blob([`<!doctype html><html lang="ru"><meta charset="utf-8"><title>Подарок.bmp — Paint</title>
+<style>body{background:teal;display:grid;place-items:center;margin:0;height:100vh}main{width:min(85vw,980px);background:silver;border:5px outset white;padding:6px}header{background:navy;color:white;font:bold 20px Tahoma;padding:7px}div{background:white;border:4px inset silver;text-align:center;padding:4vw;font:bold clamp(24px,4vw,65px) "Comic Sans MS",Arial;color:blue}b{color:red;background:yellow}button{display:block;margin:15px auto;padding:6px 40px;font:bold 22px Tahoma;border:4px outset white;background:silver;cursor:pointer}</style>
+<main><header>🎨 Подарок.bmp — Paint</header><div>пошел нахуй у меня <b>100р</b> на карте какие тебе подарки</div><button onclick="window.close()">ОК</button></main></html>`],{type:"text/html;charset=utf-8"}));
+const cake=`<svg class="cake" viewBox="0 0 420 400" aria-hidden="true" stroke="#111" stroke-width="6" stroke-linejoin="round">
+<path fill="#ff0" d="M56 17l9 35 33 8-34 7-11 38-6-36-35-9 35-8zM347 74l9 33 38 8-38 8-10 34-8-34-31-8 32-8z"/>
+<ellipse cx="212" cy="332" rx="196" ry="43" fill="cyan"/>
+<path fill="#ff86cd" d="M54 199L56 315Q193 390 363 316L362 200Z"/>
+<path fill="none" stroke="yellow" stroke-width="14" d="M59 285Q188 354 360 282"/>
+<path fill="white" d="M54 200C59 125 364 140 362 199V232Q340 255 321 232Q301 294 274 244Q252 273 225 246Q201 318 169 245Q146 279 119 237Q96 286 81 228L54 234Z"/>
+<text x="106" y="188" fill="#ff0" font-family="Arial" font-weight="900" font-size="175">17</text>
+<path fill="orange" stroke="red" d="M158 60Q136 48 160 12Q185 55 158 60M255 57Q230 48 263 8Q280 46 255 57"/>
+<path stroke="blue" d="M11 132l29 18M69 118l-8 23M370 40l23-21M390 197l25-9"/>
+<path stroke="red" d="M12 232l19 13M300 24l12 31M382 285l24-23M86 17l20 16"/>
+</svg>`;
+
+function show(n){
+if(n<0||n>=slides.length)return;
+clearInterval(timer);window.confetti?.reset?.();
+document.querySelectorAll(".spark").forEach(e=>e.remove());
+panel.querySelectorAll("video").forEach(v=>v.pause());
+root.style.setProperty("--dx",n<index?"-28px":"28px");
+index=n;mix();if(n&&!started)startMusic();
+const [tag,title,body,files,mark,a,b]=slides[n],last=n===slides.length-1;
+root.style.setProperty("--a",a);root.style.setProperty("--b",b);
+$("label").textContent=tag;$("strong").textContent=String(n+1).padStart(2,"0")+" / "+slides.length;
+$("nav").innerHTML=slides.map((_,i)=>'<i class="'+(i<n?"done":i===n?"now":"")+'"></i>').join("");
+prev.disabled=!n;next.disabled=last;
+root.className="paint";
+panel.className=["intro","media","media meme","media wide","media","media","media","solo","media wide cyber","solo wish","solo offer"][n];
+$("footer span").textContent="1920 × 1080 пикс.     |     ←  →  /  Пробел";
+$("footer b").innerHTML="000000 808080 800000 808000 008000 008080 000080 800080 808040 004040 0080ff 004080 4000ff 804000 ffffff c0c0c0 ff0000 ffff00 00ff00 00ffff 0000ff ff00ff ffff80 00ff80 80ffff 8080ff ff0080 ff8040".split(" ").map(c=>'<i style="background:#'+c+'"></i>').join("");
+panel.innerHTML='<div class="copy"><h1></h1><p></p></div>'+(files.length?'<div class="files"></div>':n===0?cake:"");
+$("h1").textContent=title;$("p").textContent=body;
+$(".copy").dataset.tag=tag;
+if(n===2)$("h1").innerHTML='Я жму 90кг в жиме<svg viewBox="0 0 400 80" aria-hidden="true"><path fill="none" stroke="red" stroke-width="10" stroke-linejoin="round" d="M5 6L53 72 19 60M53 72L55 38 M165 3L133 71 122 39M133 71L166 53 M390 8L194 71 220 36M194 71L244 74"/></svg>';
+if(!n){
+$("h1").innerHTML='здарова<br>лопух<em>с 17 летием</em>';
+$(".copy").insertAdjacentHTML("beforeend","<small>(сделано саньком и шедевральным chatgpt astra 6.3)</small>");
+}
+if(n===9)$("p").insertAdjacentHTML("beforeend","<br><b>с днем рождения котик</b>");
+if(last){
+const ad=document.createElement("a");ad.href=giftURL;ad.target="_blank";ad.rel="noopener";ad.className="ad";ad.textContent="КЛИКНИ!!!";$(".copy").append(ad);
+}
+if(!n||last){
+const btn=document.createElement("button");btn.className="action";
+btn.textContent=last?"Посмотреть ещё раз":"Погнали →";btn.onclick=()=>show(last?0:1);$(".copy").append(btn);
+}
+for(const file of files){
+const video=/\.mp4$/i.test(file),el=document.createElement(video?"video":"img");
+if(video){el.onplay=el.onpause=el.onended=el.onvolumechange=mix;el.muted=false;el.volume=1;el.controls=true;el.playsInline=true}else el.alt=title;
+el.onerror=()=>{const info=document.createElement("span");info.textContent="Не удалось открыть "+file;el.replaceWith(info)};
+
+const cover=document.createElement("button");
+cover.className="cover";
+cover.innerHTML=video?"▶ Видео со звуком<span>Открыть</span>":"▧ Фото<span>Открыть</span>";
+$(".files").append(cover);
+cover.onclick=()=>{
+ cover.replaceWith(el);
+ el.src=file;
+ if(video)el.play().catch(()=>{el.controls=true});
+};
+}
+panel.style.animation="none";void panel.offsetWidth;panel.style.animation="";
+if(n===9||last)celebrate();
+}
+function celebrate(){
+if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+let count=0;
+function burst(){
+if(window.confetti){
+for(const x of [.1,.9])window.confetti({particleCount:55,angle:x<.5?62:118,spread:78,startVelocity:58,origin:{x,y:.77}});
+}else for(let i=0;i<60;i++){
+const e=document.createElement("i");e.className="spark";
+e.style.cssText="position:fixed;pointer-events:none;top:75%;width:9px;height:15px;left:"+(i%2?10:90)+"%;background:hsl("+Math.random()*360+" 95% 66%)";
+document.body.append(e);
+const x=(i%2?1:-1)*Math.random()*80;
+e.animate([{transform:"none"},{transform:"translate("+x/2+"vw,-"+(30+Math.random()*55)+"vh) rotate(350deg)",offset:.42},{transform:"translate("+x+"vw,26vh) rotate(850deg)"}],1500+Math.random()*850).onfinish=()=>e.remove();
+}
+if(++count===4)clearInterval(timer);
+}
+burst();timer=setInterval(burst,420);
+}
+prev.onclick=()=>show(index-1);next.onclick=()=>show(index+1);
+document.addEventListener("keydown",e=>{
+if(e.altKey||e.ctrlKey||e.metaKey||!["ArrowLeft","ArrowRight"," "].includes(e.key))return;
+if(e.target.tagName==="VIDEO"||(e.key===" "&&e.target.matches("button,a")))return;
+e.preventDefault();if(!e.repeat)show(index+(e.key==="ArrowLeft"?-1:1));
+});
+show(0);
+</script>
+</html>
+
